@@ -9,7 +9,7 @@ I'm looking for a junior penetration tester or security analyst role.
 
 ## What I'm doing now
 - Leading a 10-person team in the Digital Egypt Pioneers Initiative (DEPI), Infrastructure & Security track
-- Building a penetration testing framework as my graduation project
+- Building web and API security projects, and sharpening my skills through labs and bug bounty research
 - Practicing on TryHackMe and PortSwigger Web Security Academy
 - Doing bug bounty research on HackerOne
 
